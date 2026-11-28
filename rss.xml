@@ -1,72 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
 <title>feed</title>
 <link>https://grasdira.github.io/ekxtds4c4tag/</link>
 <description>feed</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 28 Nov 2026 11:17:54 +0800</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 12:13:02 +0800</lastBuildDate>
 <atom:link href="https://grasdira.github.io/ekxtds4c4tag/rss.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>磁鐵</title>
 <link>https://grasdira.github.io/ekxtds4c4tag/DJDBE7</link>
 <guid isPermaLink="false">DJDBE7</guid>
-<pubDate>Sat, 28 Nov 2026 11:17:54 +0800</pubDate>
+<pubDate>Sat, 28 Nov 2026 12:13:02 +0800</pubDate>
 <dc:creator>豐田牙醫診所</dc:creator>
 <category>其他</category>
+<category domain="post_tag" nicename="其他">其他</category>
 <category>案例介紹</category>
-<description>磁鐵（共 4 張圖）</description>
-<enclosure url="https://grasdira.github.io/ekxtds4c4tag/img/DJDBE7/01.jpg" length="41502" type="image/jpeg" />
-<content:encoded><![CDATA[<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DJDBE7/01.jpg" alt="磁鐵 1" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DJDBE7/02.jpg" alt="磁鐵 2" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DJDBE7/03.jpg" alt="磁鐵 3" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DJDBE7/04.jpg" alt="磁鐵 4" /></p>]]></content:encoded>
+<category domain="post_tag" nicename="案例介紹">案例介紹</category>
+<description>磁鐵｜豐田牙醫診所其他案例分享（共 4 張圖）</description>
+<enclosure url="https://grasdira.github.io/ekxtds4c4tag/img/other-DJDBE7-01.jpg" length="41502" type="image/jpeg" />
+<media:content url="https://grasdira.github.io/ekxtds4c4tag/img/other-DJDBE7-01.jpg" medium="image" type="image/jpeg" width="1600" height="1200" />
+<content:encoded><![CDATA[<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/other-DJDBE7-01.jpg" alt="磁鐵 1" width="1600" height="1200" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/other-DJDBE7-02.jpg" alt="磁鐵 2" width="1600" height="1200" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/other-DJDBE7-03.jpg" alt="磁鐵 3" width="1600" height="1200" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/other-DJDBE7-04.jpg" alt="磁鐵 4" width="1600" height="1200" /></p>]]></content:encoded>
 </item>
 <item>
 <title>根尖逆充填2</title>
 <link>https://grasdira.github.io/ekxtds4c4tag/DR7PFN</link>
 <guid isPermaLink="false">DR7PFN</guid>
-<pubDate>Sat, 28 Nov 2026 11:16:54 +0800</pubDate>
+<pubDate>Sat, 28 Nov 2026 12:12:02 +0800</pubDate>
 <dc:creator>豐田牙醫診所</dc:creator>
-<category>口腔小手術</category>
-<category>根管治療</category>
-<category>案例介紹</category>
-<description>根尖逆充填2（共 5 張圖）</description>
-<enclosure url="https://grasdira.github.io/ekxtds4c4tag/img/DR7PFN/01.jpg" length="47139" type="image/jpeg" />
-<content:encoded><![CDATA[<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DR7PFN/01.jpg" alt="根尖逆充填2 1" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DR7PFN/02.jpg" alt="根尖逆充填2 2" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DR7PFN/03.jpg" alt="根尖逆充填2 3" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DR7PFN/04.jpg" alt="根尖逆充填2 4" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/DR7PFN/05.jpg" alt="根尖逆充填2 5" /></p>]]></content:encoded>
+<category domain="post_tag" nicename="口腔小手術">口腔小手術</category>
+<category domain="post_tag" nicename="根管治療">根管治療</category>
+<category domain="post_tag" nicename="案例介紹">案例介紹</category>
+<description>根尖逆充填2｜豐田牙醫診所口腔小手術案例分享（共 5 張圖）</description>
+<enclosure url="https://grasdira.github.io/ekxtds4c4tag/img/surgery-DR7PFN-01.jpg" length="47139" type="image/jpeg" />
+<media:thumbnail url="https://grasdira.github.io/ekxtds4c4tag/img/surgery-DR7PFN-01.jpg" width="1600" height="1200" />
+<content:encoded><![CDATA[<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/surgery-DR7PFN-01.jpg" alt="根尖逆充填2 1" style="max-width:100%;height:auto;" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/surgery-DR7PFN-02.jpg" alt="根尖逆充填2 2" style="max-width:100%;height:auto;" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/surgery-DR7PFN-03.jpg" alt="根尖逆充填2 3" style="max-width:100%;height:auto;" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/surgery-DR7PFN-04.jpg" alt="根尖逆充填2 4" style="max-width:100%;height:auto;" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/surgery-DR7PFN-05.jpg" alt="根尖逆充填2 5" style="max-width:100%;height:auto;" /></p>]]></content:encoded>
 </item>
 <item>
 <title>大範圍缺牙</title>
 <link>https://grasdira.github.io/ekxtds4c4tag/8DVWIA</link>
 <guid isPermaLink="false">8DVWIA</guid>
-<pubDate>Sat, 28 Nov 2026 11:15:54 +0800</pubDate>
+<pubDate>Sat, 28 Nov 2026 12:11:02 +0800</pubDate>
 <dc:creator>豐田牙醫診所</dc:creator>
-<category>齒列矯正</category>
-<description>大範圍缺牙（共 4 張圖）</description>
-<enclosure url="https://grasdira.github.io/ekxtds4c4tag/img/8DVWIA/01.jpg" length="172948" type="image/jpeg" />
-<content:encoded><![CDATA[<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/8DVWIA/01.jpg" alt="大範圍缺牙 1" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/8DVWIA/02.jpg" alt="大範圍缺牙 2" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/8DVWIA/03.jpg" alt="大範圍缺牙 3" /></p>
-<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/8DVWIA/04.jpg" alt="大範圍缺牙 4" /></p>]]></content:encoded>
-</item>
-<item>
-<title>植牙假牙的固定方式</title>
-<link>https://grasdira.github.io/ekxtds4c4tag/3GWCOC</link>
-<guid isPermaLink="false">3GWCOC</guid>
-<pubDate>Sat, 28 Nov 2026 11:14:54 +0800</pubDate>
-<dc:creator>豐田牙醫診所</dc:creator>
-<category>人工植牙</category>
-<description>分為螺絲固定式植牙假牙、黏著固定式植牙假牙。
-螺絲固定式假牙顧名思義是將植牙的牙冠以螺絲的方式固定於人工牙根上，其可拆卸的方式，方便日後的拆卸、保養或維修。在製作上，醫師會在牙齒的咬合面(後牙)或內面(前牙)鑽一個孔洞，置入螺絲來固定植牙的</description>
-<content:encoded><![CDATA[<p>分為螺絲固定式植牙假牙、黏著固定式植牙假牙。</p>
-<p>螺絲固定式假牙顧名思義是將植牙的牙冠以螺絲的方式固定於人工牙根上，其可拆卸的方式，方便日後的拆卸、保養或維修。在製作上，醫師會在牙齒的咬合面(後牙)或內面(前牙)鑽一個孔洞，置入螺絲來固定植牙的牙墩，患者回診檢查追蹤牙齒狀況時，可以讓醫師方便的卸下假牙，徹底清潔植體周圍的環境，減少植體牙周炎的機率，延長植牙的使用年限。螺絲固定式假牙的製作比較精密。製作特在假牙頂部保留一微小快拆孔，(雖然有點醜)日後若假牙需要取下維修或加瓷關閉牙縫減少塞食物，過程輕鬆可免受敲擊之苦。且卸下後可於口外清除溢出之界面殘膠，減少殘膠引起植體周圍發炎的可能，再以螺絲固位的方式輕鬆將假牙鎖回植體牙根上。</p>
-<p>黏著固定式假牙是先將支撐牙冠的支台鎖進植體內，再使用黏著劑將假牙的牙冠黏在植體的支台上，它的製作精密度比較不用這麼高，因此假牙製作上比較容易成功(PASSIVE FIT)，並且牙冠保持完整無螺絲孔的外型，美觀上比較仿真漂亮因而受歡迎，然而沒有處理好黏著劑問題，太多而溢出的黏著劑會刺激植體周圍的牙肉，牙齦會有紅腫、發炎等症狀。溢出的黏著劑若附著於植體上，更有可能變成人造牙結石，這是導致黏著式固定假牙失敗的潛在原因之一。螺絲固定式假牙與黏著固定式假牙都是正規的做法，但綜上所述似乎螺絲固定式的植牙優點更多，那麼為什麼有些患者的植牙仍是以黏著的方式來固定呢？這是因為螺絲固定式植牙的限制比較多，包含植體的角度、位置等等，尤其在前牙的部份，是比較不容易做到人工植牙的「螺絲固定式」假牙，因此患者的牙齒必須滿足一定的條件，醫師才有辦法以螺絲固定的方式來做植牙。</p>
-<p>醫師會根據患者的臨床狀況，例如前後牙位，咬合空間、植牙的角度深度、美觀，為患者選擇最合適的植牙假牙固定方式。患者道聽途說，固執堅持某種固定方式，沒有聽從醫療專業，造成植牙的併發症或是不理想的治療結果，甚至造成醫病衝突，是非常得不償失的事情。</p>
-<table border="1" cellpadding="6"><tr><th></th><th>黏著固定式假牙</th><th>螺絲固定式假牙</th></tr><tr><td>優點</td><td>1.沒有螺絲孔較為美觀<br />2.密合度上較容易達到標準</td><td>1.沒有黏著劑問題，比較不會有植體周圍發炎<br />2.方便修改調整假牙，只要鬆開螺絲即可<br />3.可輕易使用於咬合垂直高度不足的地方(臨床牙冠高度&lt;5mm)</td></tr><tr><td>缺點</td><td>1.黏著劑清理不乾淨會造成發炎<br />2.若黏死將無任何修改機會<br />3.若不黏死必需考慮要有足夠的支台高度，避免脫落(VD&gt;7mm)</td><td>1.有螺絲孔美觀上比較不完美<br />2.密合度上較不易達到標準(Passive fit)，特別是牙橋</td></tr></table>]]></content:encoded>
+<dc:subject>齒列矯正</dc:subject>
+<description>大範圍缺牙｜豐田牙醫診所齒列矯正案例分享（共 4 張圖）</description>
+<enclosure url="https://grasdira.github.io/ekxtds4c4tag/img/ortho-8DVWIA-01.jpg" length="172948" type="image/jpeg" />
+<media:content url="https://grasdira.github.io/ekxtds4c4tag/img/ortho-8DVWIA-01.jpg" medium="image" type="image/jpeg" width="1600" height="1200" />
+<media:thumbnail url="https://grasdira.github.io/ekxtds4c4tag/img/ortho-8DVWIA-01.jpg" width="1600" height="1200" />
+<content:encoded><![CDATA[<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/ortho-8DVWIA-01.jpg" alt="大範圍缺牙 1" width="1600" height="1200" style="max-width:100%;height:auto;" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/ortho-8DVWIA-02.jpg" alt="大範圍缺牙 2" width="1600" height="1200" style="max-width:100%;height:auto;" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/ortho-8DVWIA-03.jpg" alt="大範圍缺牙 3" width="1600" height="1200" style="max-width:100%;height:auto;" /></p>
+<p><img src="https://grasdira.github.io/ekxtds4c4tag/img/ortho-8DVWIA-04.jpg" alt="大範圍缺牙 4" width="1600" height="1200" style="max-width:100%;height:auto;" /></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
